@@ -1,4 +1,4 @@
-James' Fall 2019 Tech Journal 
+# James' Fall 2019 Tech Journal 
 
 Course Journals
 
