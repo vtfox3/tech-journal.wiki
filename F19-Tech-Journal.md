@@ -1,5 +1,5 @@
 # James' Fall 2019 Tech Journal 
 
-Course Journals
+## Course Journals
 
 [[SYS-255]]
