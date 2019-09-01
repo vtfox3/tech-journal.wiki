@@ -1,3 +1,4 @@
+_OpnSense is an open source, free, firewall and remote routing software_
 1. Select 2 to Set interface IP Address
 * Select 2 again to pick the WAN interface
 * Do not use DHCP to configure the WAN IPv4 address
