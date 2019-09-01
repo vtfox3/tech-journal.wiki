@@ -1,0 +1,1 @@
+_VSphere is very similar to other VM's (Virtual Machines), such as VMware, but the deciding factor that sets it apart from others is that you can remotely connect to a VM on a seperate network using cloud computing. _
