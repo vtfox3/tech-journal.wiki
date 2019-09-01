@@ -1,0 +1,3 @@
+# Dynamic Host Configuration Protocol
+
+Dynamic Host Configuration Protocol, or DHCP, is a network management protocol utilizing UDP/IP networks to dynamically assign IP addresses and other configuration parameters to each device on a given network, so they can communicate with other IP addresses on other networks. This removes the need for a network administrator, and removes the responsibility of the user to manually set IP addresses.
