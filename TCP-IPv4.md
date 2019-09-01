@@ -1,0 +1,1 @@
+_TCP (Transmission Control Protocol) IPv4 (Internet Protocol Version 4) routes most internet traffic, and is one of the fundamental protocols of standards-based internetworking methods. IPv4 utilizes a 32 bit address space, limiting the number of unique hosts to 4,294,967,296 hosts, with a large percentage of these being reserved for special networking methods._
