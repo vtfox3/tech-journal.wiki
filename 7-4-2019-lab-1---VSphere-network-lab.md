@@ -2,5 +2,5 @@ This Lab focused on creating a private LAN using the [[OpnSense]] firewall, whic
 
 
 # Research Topics
-[[OpnSense]]  
-[[VSphere]]
+* [[OpnSense]]  
+* [[VSphere]]
