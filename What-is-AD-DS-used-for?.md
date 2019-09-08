@@ -1,0 +1,1 @@
+AD DS is an Active Directory Management tool, which is used for user provisioning and Active Directory administration, allowing only authorized users to perform certain administrative actions. AD DS allows users to complete these actions with the click of a mouse instead of needing a deep understanding of PowerShell.  
