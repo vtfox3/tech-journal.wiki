@@ -1,0 +1,1 @@
+_Use nslookup or ipconfig /all_
