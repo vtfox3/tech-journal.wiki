@@ -11,3 +11,5 @@ GATEWAY=10.0.5.2
 DNS1=10.0.5.5  
 
 DOMAIN=example.local  
+
+these are all simply example inputs
