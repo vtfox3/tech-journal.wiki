@@ -7,3 +7,5 @@ End of Lab1
 * [[VSphere]]  
 * [[DHCP]]
 * [[TCP/IPv4]]
+
+## Steps to complete for assessment
