@@ -1,3 +1,5 @@
+# Static IP commands to enter
+
 BOOTPROTO=none  
 
 ONBOOT=yes  
