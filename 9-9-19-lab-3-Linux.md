@@ -18,4 +18,4 @@ We then gained remote access of our ad01 box using our linux box by using the ss
 * [[these steps]]
 
 ## Steps for assessment
-*[[WALKTHROUGH]]
+*[[WALKTHROUGH3]]
