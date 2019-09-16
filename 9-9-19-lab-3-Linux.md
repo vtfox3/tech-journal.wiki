@@ -15,4 +15,4 @@ We then gained remote access of our ad01 box using our linux box by using the ss
 
 ## Things to remember
 * [[powershell]]
-* [[these step]]
+* [[these steps]]
