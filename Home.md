@@ -6,3 +6,6 @@
 
 ## In class notes
 [[ADDS DNS]]
+
+## Homework/ MISC.
+[[Linux File Permissions]]
