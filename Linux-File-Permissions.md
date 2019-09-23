@@ -1,4 +1,4 @@
 Using PuTTy on my ad01 box, I started by creating 3 new users, Fred, Bob, and Alice, using the commands _useradd x_ and _passwd x_ (where x is the name of the individual). While active as root user, _groupadd marketing_ and _groupadd management_ were used to create the two new groups needed. Also as root, _usermod -a -G marketing fred_ was used to place fred in the marketing group, the same was done for bob, while alice was placed in management. Using the command _mkdir_, I created the marketing and management directories. _grep marketing /etc/group_ shows members of group, same can be done for management. _touch_ or _cat_ are used to create new files. _ls -l filename.txt_ is used to view the permissions/accessibility of a file. First 3 letters in permissions are specific users permissions over that file, next 3 are for the group access of that file. _chgrp management ./management_ changes the group permissions of the management file to management group. chmod g+-rwx ./management changes the group permissions of management file, read, write, execute.  
 chmod a+- == all  
-chmod o+- == other
+chmod o+- == other  
 chmod g +- == group
