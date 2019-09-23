@@ -1,0 +1,1 @@
+Schema objects make up a database, which is essencially ADDS, think of them as the building blocks. They're essentially and instruction sheet listing all of the available pieces. DEf: a conception of what is common to all members of a class; a general or essential type or form.
