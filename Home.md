@@ -2,12 +2,12 @@
 [[7/4/2019 lab 1 VSphere network lab]]  
 [[9/1/2019 lab 2 ADDS]]  
 [[9/9/19 lab 3 Linux]]  
-[[9/16/2019 lab 4 DHCP]]
+[[9/16/2019 lab 4 DHCP]]  
 [[9/23/2019 lab 5 ADDS and Group Policy]]
 
 ## In class notes
 [[ADDS DNS]]
 
 ## Homework/ MISC.
-[[Linux File Permissions]]
+[[Linux File Permissions]]  
 [[Securing SSH]]
