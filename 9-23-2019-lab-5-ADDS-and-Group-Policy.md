@@ -8,9 +8,13 @@
 * Now, remove Authenticated Users. Add Domain Computers in place of Authenticated Users. At the top of this tab select Delegation -> advanced -> select deny for Apply Group Policy, and allow for Read.  
 * Now, right-click on sys255-desktop and select edit. Open Server Manager, under Local Server turn off IE Enhanced Security Configuration.  
 * Create a new folder of the C drive on the ad01 server titled Wallpapers and save an image in it. Once this is done, right click on wallpapers folder and under sharing tab and select share. Type Everyone and allow them to read.  
-* Back in Group Policy Management EDITOR, under User Configuration -> Policies -> administrative templates -> desktop -> desktop (again), find the Desktop Wallpaper policy. Double click on this. Select Enabled and insert file path of Wallpapers folder (\\AD01-JAMESFOX\\Wallpapers)  
-* Now on wks01f-sys255 login as bob@james.local. 
-
+* Back in Group Policy Management EDITOR, under User Configuration -> Policies -> administrative templates -> desktop -> desktop (again), find the Desktop Wallpaper policy. Double click on this. Select Enabled and insert file path of Wallpapers folder (\\AD01-JAMESFOX\Wallpapers)  
+* Now on wks01f-sys255 login as bob@james.local. The Background should be visible now
+* Log out of this and go back on to the ad01 machine under the Group Policy Management tab.
+* Under SYS-255 -> Computers, right-click on Computers and create a new GPO called DiableLastLogin
+* Right-click on this policy and click edit
+* Follow this path: Policies -> Windows Settings -> Security Settings -> Local Policies -> Security Options, and find the one titled "Interactive Logon, don't display last signed-in properties", double click to open, select Define this policy setting, select Enabled
+* 
 
 
 
