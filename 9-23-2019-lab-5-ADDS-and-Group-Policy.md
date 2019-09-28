@@ -14,8 +14,9 @@
 * Under SYS-255 -> Computers, right-click on Computers and create a new GPO called DiableLastLogin
 * Right-click on this policy and click edit
 * Follow this path: Policies -> Windows Settings -> Security Settings -> Local Policies -> Security Options, and find the one titled "Interactive Logon, don't display last signed-in properties", double click to open, select Define this policy setting, select Enabled
-* Log into 
-
+* Log into wks01 as james.fox-adm@james.local and open powershell (RUN AS ADMINISTRATOR)
+* use commands _gpupdate /force_ and _gpresult /scope computer /r_
+*Log out and see that there is no evidence of last login
 
 
 
