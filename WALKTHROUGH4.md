@@ -18,7 +18,6 @@
 * INDENT _option domain-name-servers 10.0.5.5;_
 * INDENT _range 10.0.5.100 10.0.5.150;_
 *}
-* `IN CASE THIS BREAKS` --- Amber
 * save file
 * systemctl start dhcpd
 * systemctl status dhcpd
