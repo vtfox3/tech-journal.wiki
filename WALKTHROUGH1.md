@@ -1,3 +1,4 @@
+#OpnSense fw01
 * On Vshpere, **right click** on _fw01-sys255-james.fox_ and select **settings**  
 * First network adapter needs to be **WAN** and second needs to be **LAN-james.fox**  
 * Boot fw01  
@@ -29,3 +30,15 @@
 * Press **ENTER** to bypass IPv6 config
 * **DO NOT** enable LAN DHCP server
 * **DO NOT** revert to HTTP
+
+# Windows 10 wks01
+* Set network adapter to **LAN-james.fox**
+* Turn on wks01
+* **MAKE AN ADMIN USER**
+* In windows search bar, type account -- choose **Manage your account**
+* Choose sign-in options and add a password -- make it (**Cro***TT****A**)
+* Choose **Other people** and create a new user
+* Username == **james.fox-loc**  
+Full name == james fox  
+Description == james.fox Local account  
+Password == (**Ja***F******)
