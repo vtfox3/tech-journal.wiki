@@ -1,0 +1,1 @@
+* On Vshpere, go to _fw01-sys255-james.fox_ and select #settings#
