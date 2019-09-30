@@ -36,9 +36,9 @@
 * Turn on wks01
 * **MAKE AN ADMIN USER**
 * In windows search bar, type account -- choose **Manage your account**
-* Choose sign-in options and add a password -- make it (**Cro***TT****A**)
+* Choose sign-in options and add a password -- make it (** Cro***TT****A **)
 * Choose **Other people** and create a new user
 * Username == **james.fox-loc**  
 Full name == james fox  
 Description == james.fox Local account  
-Password == (**Ja***F******)
+Password == (** Ja***F******)
