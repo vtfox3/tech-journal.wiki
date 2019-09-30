@@ -42,5 +42,35 @@
 Full name == james fox  
 Description == james.fox Local account  
 Password == (xxJaxxxFxxxxxx) **uncheck user must change password box**
-
-
+* Go to _Local Users And Groups_
+* Select users, and james.fox-loc properties
+* Select **Member Of**
+* Select Add
+* Enter object: WKS01-JAMES\Administrators
+* Press Okay - should see administrator group added
+* **RE-LOGIN** as james.fox-loc
+* go to control panel
+* Select _Network and Internet_
+* Select _network and sharing center_
+* Select _Ethernet_
+* Select _Properties_
+* Find IPv4 (TCP/IPv4)
+* Use the following IP settings:
+* IP address **10.0.5.100**
+* Subnet mask **255.255.255.0**
+* Default Gateway **10.0.5.2**
+* leave alternate dns server empty and make sure "Validate settings upon exit" is unchecked
+* **Hostname needs to be changed. To do so follow next steps**
+* My PC --> properties --> settings --> Change
+* **Computer name: wks01-James**
+* restart computer
+* Go to https://10.0.5.2 and bypass cert warning
+* Log into opnsense using root and same password as the opnsense console
+* System Wizard: General information
+* Hostname: fw1-james
+* Domain: james.local
+* System Wizard: configure WAN interface
+* RFC1918 networks: uncheck "block private networks from entering via WAN"
+* System Wizard: Set root password, use (xxJaxxxFxxxxxx)
+* In powershell on this machine, use commands _whoami_, _ping_ champlain.edu, _hostname_
+ 
