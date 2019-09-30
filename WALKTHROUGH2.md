@@ -58,4 +58,11 @@
 
 ## wks01 joining james.local
 
-*  
+*  set wks01's dns to 10.0.5.5 (ad01's address) ...
+* to do so, go to Ethernet0 status --> ethernet0 properties --> IPv4 properties
+* preferred dns server: 10.0.5.5
+* ping fw01-james.james.local
+* ping james.local
+* control panel --> system and security --> system --> computer name/domain changes --> domain: james
+* sign in with james.fox-adm
+* restart wks01 ---- should welcome to the james domain
