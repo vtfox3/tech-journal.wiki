@@ -66,3 +66,5 @@
 * control panel --> system and security --> system --> computer name/domain changes --> domain: james
 * sign in with james.fox-adm
 * restart wks01 ---- should welcome to the james domain
+
+[[WALKTHROUGH3]]
