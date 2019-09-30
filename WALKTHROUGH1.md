@@ -74,3 +74,5 @@ Password == (xxJaxxxFxxxxxx) **uncheck user must change password box**
 * System Wizard: Set root password, use (xxJaxxxFxxxxxx)
 * In powershell on this machine, use commands _whoami_, _ping_ champlain.edu, _hostname_
  
+
+[[WALKTHROUGH2]]
