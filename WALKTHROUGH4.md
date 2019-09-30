@@ -45,4 +45,3 @@
 ## wireshark
 * to release current dhcp use _ipconfig /release_
 
-[[WALKTHROUGH5]]
