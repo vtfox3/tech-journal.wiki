@@ -13,4 +13,19 @@
 * Select **2** -- select WAN interface
 * **DO NOT** use DHCP to configure WAN IPv4 address
 * Enter address of **10.10.17.138**
-* 
+* 24 bit subnet mask
+* For WAN, upstream gateway is **10.0.17.2**
+* Use **10.0.17.2** as IP name server 
+* When asked about DHCP respond **no**
+* Press **Enter** to bypsss IPv6 configuration
+* When asked about HTTP for the GUI, respond **no**
+* Select **2** -- Set Interface IP address
+* Select **1** to select LAN interface
+* Still not using DHCP 
+* LAN address is **10.0.5.2**
+* Using a 24 bit subnet mask
+* No upstream gateway, so press **ENTER** to skip
+* No DHCP
+* Press **ENTER** to bypass IPv6 config
+* **DO NOT** enable LAN DHCP server
+* **DO NOT** revert to HTTP
