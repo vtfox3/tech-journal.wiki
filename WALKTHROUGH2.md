@@ -23,7 +23,7 @@
 **Next steps apply for only those screens where non-default configuration is required**
 * Within Server Roles, select Active Directory Domain Services -> add features and **check off** active directory domain services
 * choose restart destination server option, and select yes on confirmation dialogue
-* click red flag with ! and click **promote this server to a domain controller**
+* **click red flag with ! and click promote this server to a domain controller**
 * maneuver to deploy configuration on the left hand side and select **add new forest**
 * enter root domain name as james.local
 * DSRM password set as xxJaxxxFxxxxxx
