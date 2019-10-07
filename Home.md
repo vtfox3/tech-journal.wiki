@@ -3,7 +3,7 @@
 [[9/1/2019 lab 2 ADDS]]  
 [[9/9/19 lab 3 Linux]]  
 [[9/16/2019 lab 4 DHCP]]  
-[[9/23/2019 lab 5 ADDS and Group Policy]]
+[[9/23/2019 lab 5 ADDS and Group Policy]]  
 [[10/7/2019 lab 6 Lab Server Core & Remote Administrator Tools]]
 
 ## In class notes
