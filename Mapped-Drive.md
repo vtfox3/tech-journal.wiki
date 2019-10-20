@@ -14,3 +14,8 @@ In the general properties
 * Select the Drive letter
 * check off reconnect
 * leave everything else the same
+
+11) in the Common tab properties
+* check off 'run in logged-on user's security context'
+* click apply then okay
+12) Either reboot PC or run gpupdate /force in cmd or both
