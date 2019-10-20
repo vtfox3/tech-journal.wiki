@@ -12,4 +12,4 @@
 ## Homework/ MISC.
 [[Linux File Permissions]]  
 [[Securing SSH]]  
-[[Mapped Drive]]
+[[How To Make A Mapped Drive]]
