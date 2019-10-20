@@ -11,5 +11,5 @@
 
 ## Homework/ MISC.
 [[Linux File Permissions]]  
-[[Securing SSH]]
+[[Securing SSH]]  
 [[Mapped Drive]]
