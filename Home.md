@@ -12,4 +12,6 @@
 ## Homework/ MISC.
 [[Linux File Permissions]]  
 [[Securing SSH]]  
-[[How To Make A Mapped Drive]]
+[[How To Make A Mapped Drive]]  
+[[Linux Domain Join]]  
+[[Apache installation and firewall-cmd config]]  
