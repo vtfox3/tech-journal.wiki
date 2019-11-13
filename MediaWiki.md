@@ -1,3 +1,8 @@
+Follow this: https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-7  
+
+Then this: https://www.digitalocean.com/community/tutorials/how-to-install-mediawiki-on-centos-7
+
+
 ## installing sql 
 1) dhclient to get ip
 2)install apache + firewall settings (sudo firewall-cmd --permanent --add-port=80/tcp  
