@@ -9,6 +9,9 @@
 ## In class notes
 [[ADDS DNS]]
 
+## Assessments
+[[MediaWiki]]
+
 ## Homework/ MISC.
 [[Linux File Permissions]]  
 [[Securing SSH]]  
