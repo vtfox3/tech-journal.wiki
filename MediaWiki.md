@@ -19,5 +19,7 @@ sudo firewall-cmd --reload)
 3) 
 
 
-add user usermod -aG wheel adds user  
+useradd james  
+passwd james -- edit passwd  
+edit user privileges usermod -aG wheel james  
 nmtui to connect to domain
