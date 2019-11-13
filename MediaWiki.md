@@ -1,7 +1,7 @@
 ## installing sql 
 1) dhclient to get ip
-2)install apache + firewall settings (sudo firewall-cmd --permanent --add-port=80/tcp
-sudo firewall-cmd --permanent --add-port=443/tcp
+2)install apache + firewall settings (sudo firewall-cmd --permanent --add-port=80/tcp  
+sudo firewall-cmd --permanent --add-port=443/tcp  
 sudo firewall-cmd --reload)
 3) install wget
 4) install mysql (wget https://dev.mysql.com/get/mysql80-community-release-el8-1.noarch.rpm)
