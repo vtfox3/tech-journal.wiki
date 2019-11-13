@@ -17,3 +17,7 @@ sudo firewall-cmd --reload)
 1) systemctl start mysqld
 2) sudo systemctl status mysqld
 3) 
+
+
+add user usermod -aG wheel adds user  
+nmtui to connect to domain
