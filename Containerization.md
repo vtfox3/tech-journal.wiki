@@ -1,0 +1,1 @@
+Basically, containerization is a slimmed-down alternative to a full virtual machine, which allows a vm to run on any suitable machine without any worries about dependancy issues. 
