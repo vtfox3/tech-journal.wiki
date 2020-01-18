@@ -3,5 +3,5 @@ Set up for AD01 was a little different as it's now no longer a windows machine a
 
 Terms and topics:  
 1. [[What is server core?]]
-2. [[]]
-3. [[]]
+2. [[Containerization]]
+3. [[DNS resource record]]
