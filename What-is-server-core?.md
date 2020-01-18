@@ -1,0 +1,1 @@
+Windows Server Core is a minimal installation of Windows Server, lacking the normal UI that comes with Windows Server with Desktop Experience. Server Core has all of the capabilities of desktop experience, but without a traditional UI.
