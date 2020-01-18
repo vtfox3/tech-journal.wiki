@@ -1,0 +1,1 @@
+DNS Resource Records, or RR's, are units of information in DNS zone files. They're the fundamental building blocks of host-name and IP information. RR's come in many different types and formats. 
