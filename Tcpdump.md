@@ -1,0 +1,1 @@
+Tcpdump runs under the CLI and allows the user to display TCP/IP packets being sent and received on a local connection.  
