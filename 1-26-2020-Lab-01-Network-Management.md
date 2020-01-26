@@ -1,0 +1,2 @@
+Installing SNMP service on AD01 and SNMP tools on MGMT computers: 
+Log into MGMT computer and open server manager --> right-click on AD01-JAMES server --> select "_add roles and features_"   --> select Features --> SNMP service. 
