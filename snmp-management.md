@@ -1,0 +1,1 @@
+The command _snmpwalk_ is used on linux systems and uses [[_GETNEXT requests_]] to query a network device for information about itself. 
