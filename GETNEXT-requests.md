@@ -1,0 +1,1 @@
+GETNEXT requests query a list of info from a remote device, but if it is issued on an object that doesn't exist, it will the next existing instance in the tree. 
