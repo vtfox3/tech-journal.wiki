@@ -1,8 +1,8 @@
 # SYS-265  
 ## Labs
 [[1/13/2020 Lab 00 Routing and Windows]]  
-[[1/26/2020 Lab 01 Network Management]]
-[[2/9/2020 Lab 02 CentOS 8]]
+[[1/26/2020 Lab 01 Network Management]]  
+[[2/9/2020 Lab 02 CentOS 8]]  
   
   
 # SYS-255
