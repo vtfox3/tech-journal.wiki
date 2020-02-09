@@ -1,0 +1,3 @@
+Basically, CentOS 8 is basically the same as 7 from a user view, but a few improvements have been made in the GUI and networking area. CentOS 8 is distributed using TCP networking stack 4.16, allowing for increased scalability, stability, and performance. Apparently, multi-monitor handling and UI scaling have also been improved, resulting in a cleaner, crisper text. That bit is about all I noticed while using CenOS 8, along with a few minor command changes. 
+
+Refercnce: -- https://computingforgeeks.com/centos-released-centos-8-new-features/
