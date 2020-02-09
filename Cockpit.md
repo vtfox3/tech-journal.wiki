@@ -1,0 +1,1 @@
+Cockpit is basically a system manager GUI, allowing the administration of a Linux box using a mouse via a web browser instead of controlling the machine using solely command-line. 
