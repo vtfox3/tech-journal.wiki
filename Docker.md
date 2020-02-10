@@ -6,3 +6,5 @@
 3. Changing IP settings, again, isn't as easy as using nmtui, but can be done with a few simple [[steps]]
 
 4. Make sure to add A and PTR records to DNS on server manager
+
+5. [[Install Docker]] on docker01
