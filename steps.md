@@ -8,3 +8,4 @@
                  gateway4: _gateway address_  
                  nameservers:  
                          addresses: [8.8.8.8, 8.8.4.4]
+* Once this is done, _sudo netplan apply_, and _ip a_ -- your new ip should be here
