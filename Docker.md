@@ -4,3 +4,5 @@
 2. Changing _[[hostname]]_ is fairly easy, however nmtui isn't compatable on these ubuntu machines, so it's done a little differently.  
 
 3. Changing IP settings, again, isn't as easy as using nmtui, but can be done with a few simple [[steps]]
+
+4. Make sure to add A and PTR records to DNS on server manager
