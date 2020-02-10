@@ -1,2 +1,2 @@
 # Ubuntu tips and tricks
-_[[Adding users and changing privileges]]_ differs from CentOS. 
+_[[Adding users and changing privileges]]_ differs from CentOS in that the CentOS syntax is _technically_ correct, but it doesn't save the user information properly, so in order to save user credentials correctly a few changes need to be made.  
