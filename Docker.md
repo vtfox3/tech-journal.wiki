@@ -1,2 +1,4 @@
 # Ubuntu tips and tricks
-_[[Adding users and changing privileges]]_ differs from CentOS in that the CentOS syntax is _technically_ correct, but it doesn't save the user information properly, so in order to save user credentials correctly a few changes need to be made.  
+1. _[[Adding users and changing privileges]]_ differs from CentOS in that the CentOS syntax is _technically_ correct, but it doesn't save the user information properly, so in order to save user credentials correctly a few changes need to be made.  
+
+2. Changing _[[hostname]]_ is fairly easy, however nmtui isn't compatable on these ubuntu machines, so it's done a little differently. 
