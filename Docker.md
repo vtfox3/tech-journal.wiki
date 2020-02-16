@@ -15,6 +15,6 @@
 
 8. To install the latest version of archlinux use _docker run --rm /bin/echo "HELLO SYS265"_, and to see the current kernel of linux type _echo "current kernel is:$(uname -a)"_ and _docker run -it archlinux /bin/uname -a_
 
-9. Make sure to install firewall with _sudo apt install firewalld_ and start it. Add port 32768/tcp permanently and allow port 5000 to listen on mgmt01 machine. Now restart firewall and try connecting on mgmt01 www.docker01-james:32768/
+9. Make sure to install firewall with _sudo apt install firewalld_ and start it. Add port 32768/tcp permanently and allow port 5000 to listen on mgmt01 machine. Now restart firewall and try connecting on mgmt01 http://docker01-james:32768/
 
 10. Run _docker run -d -P training/webapp python app.py_ -d means run the container in the background, and -P flag means publish network ports that the container exposes.
