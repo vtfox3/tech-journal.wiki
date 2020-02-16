@@ -20,4 +20,4 @@ mysql:5.7
 
 
 Connect to drupal on a machine on the same domain http://docker01-james:8080  
-From here, configure the database name and password, then click "install site".  
+From here, enter the same user and password from the config above, then click "install site".  
