@@ -56,6 +56,7 @@ services:
       POSTGRES_PASSWORD: example
     restart: always
 ```
+Run using _docker-compose up -d --force-recreate_ and restart docker using _systemctl restart docker_
 
 Connect to drupal on a machine on the same domain http://docker01-james:8080  
 From here, enter the same user and password from the config above, then click "install site".  
