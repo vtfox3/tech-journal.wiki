@@ -7,4 +7,8 @@
 
 4. Make sure to add A and PTR records to DNS on server manager
 
-5. [[Install Docker]] on docker01
+5. [[Install Docker]] on docker01  
+
+6. Now that docker is installed, make sure to run _newgrp docker_ before running the _hello-world_ installation  
+
+7.
