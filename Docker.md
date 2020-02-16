@@ -18,3 +18,5 @@
 9. Make sure to install firewall with _sudo apt install firewalld_ and start it. Add port 32768/tcp permanently and allow port 5000 to listen on mgmt01 machine. Now restart firewall and try connecting on mgmt01 http://docker01-james:32768/
 
 10. Run _docker run -d -P training/webapp python app.py_ -d means run the container in the background, and -P flag means publish network ports that the container exposes.
+
+11. Installing wordpress, run through these steps https://docs.docker.com/compose/wordpress/ and make sure to restart docker after creating the docker-compose.yml file.
