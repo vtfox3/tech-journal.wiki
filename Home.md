@@ -5,7 +5,7 @@
 [[2/9/2020 Lab 02 CentOS 8]]  
 [[Docker]]
 ## Projects
-[[Docker]]
+[[Docker Project]]
   
 # SYS-255
 ## Welcome to the tech-journal wiki!  
