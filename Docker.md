@@ -11,4 +11,4 @@
 
 6. Now that docker is installed, make sure to run _newgrp docker_ before running the _hello-world_ installation  
 
-7.
+7. Run _sudo apt install docker-compose -y_ to be able to run _docker-compose version_
