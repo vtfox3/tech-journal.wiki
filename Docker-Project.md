@@ -17,7 +17,7 @@ $ docker run -d --name some-mysql --network some-network \
     -e MYSQL_ROOT_PASSWORD=password \
 mysql:5.7
 ```
-4. make a  file titled docker-compose.yml
+4. make a  file titled stack.yml
 copy the following code into the file:
 ```
 # Drupal with PostgreSQL
@@ -56,7 +56,7 @@ services:
       POSTGRES_PASSWORD: example
     restart: always
 ```
-Run using _docker-compose up -d --force-recreate_ and restart docker using _systemctl restart docker_
+Run using _docker-compose -f stack.yml up_ and restart docker using _systemctl restart docker_
 
 Connect to drupal on a machine on the same domain http://docker01-james:8080  
 From here, enter the same user and password from the config above, then click "install site".  
