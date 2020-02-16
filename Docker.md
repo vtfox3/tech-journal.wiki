@@ -12,3 +12,5 @@
 6. Now that docker is installed, make sure to run _newgrp docker_ before running the _hello-world_ installation  
 
 7. Run _sudo apt install docker-compose -y_ to be able to run _docker-compose version_
+
+8. To install the latest version of archlinux use _docker run --rm /bin/echo "HELLO SYS265"_, and to see the current kernel of linux type _echo "current kernel is:(uname -a)"_
