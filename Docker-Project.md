@@ -10,12 +10,11 @@ To start off, use the _docker run_ command to get the newest image for drupal: _
 2. Inside your new directory, create a .yml file for the docker-compose config: _touch drupal.yml_
 3. Inside the new drupal.yml container, copy the following code.
 ```
-$ docker run -d --name some-mysql --network some-network \
-    -e MYSQL_DATABASE=drupal \
-    -e MYSQL_USER=user \
-    -e MYSQL_PASSWORD=password \
-    -e MYSQL_ROOT_PASSWORD=password \
-mysql:5.7
+$ docker run -d --name some-postgres --network some-network \
+    -e POSTGRES_DB=drupal \
+    -e POSTGRES_USER=user \
+    -e POSTGRES_PASSWORD=pass \
+postgres:11
 ```
 4. make a  file titled stack.yml
 copy the following code into the file:
