@@ -1,0 +1,1 @@
+-d means run the container in the background, and -P flag means publish network ports that the container exposes.
