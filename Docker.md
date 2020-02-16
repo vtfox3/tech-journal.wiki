@@ -13,4 +13,6 @@
 
 7. Run _sudo apt install docker-compose -y_ to be able to run _docker-compose version_
 
-8. To install the latest version of archlinux use _docker run --rm /bin/echo "HELLO SYS265"_, and to see the current kernel of linux type _echo "current kernel is:(uname -a)"_
+8. To install the latest version of archlinux use _docker run --rm /bin/echo "HELLO SYS265"_, and to see the current kernel of linux type _echo "current kernel is:$(uname -a)"_ and _docker run -it archlinux /bin/uname -a_
+
+9. 
