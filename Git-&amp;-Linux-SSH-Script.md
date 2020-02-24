@@ -7,7 +7,7 @@ Before we go on, make sure you configure the username and email properly, using 
   
 Use the _git add ._ command, check the git status using _git status_. If there are changes ready to be committed, use _git commit -m "change notes go here"_ and _git push_.
   
-We also used Git on windows, which you can download here https://git-scm.com/downloads . 
+We also used Git on windows, which you can download here https://git-scm.com/downloads . Whenever any major changes are made make sure to commit and push said changes to the repo. When transferring to the windows machine make sure to clone the repo from github.com ^. 
 
 
 
