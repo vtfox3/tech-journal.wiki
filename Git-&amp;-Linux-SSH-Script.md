@@ -7,11 +7,10 @@ Before we go on, make sure you configure the username and email properly, using 
   
 Use the _git add ._ command, check the git status using _git status_. If there are changes ready to be committed, use _git commit -m "change notes go here"_ and _git push_.
   
-We also used Git on windows, which you can download here https://git-scm.com/downloads . Whenever any major changes are made make sure to commit and push said changes to the repo. When transferring to the windows machine make sure to clone the repo from github.com ^. 
-
-
-
-
-
-
-[[https://github.com/vtfox3/tech-journal/blob/master/sys265/linux/centos7/secure-ssh.sh]]
+We also used Git on windows, which you can download here https://git-scm.com/downloads . Whenever any major changes are made make sure to commit and push said changes to the repo. When transferring to the windows machine make sure to clone the repo from github.com ^ and _git pull_ when necessary.  
+  
+RSA keypair: on web01 machine, create a public key pair using _ssh-keygen -t rsa -C "sys265" then commit and push to repo. 
+On docker01 machine, pull newest repository version which will contain the keypair.  
+  
+Now traverse to /tech-journal/sys265/linux/centos7/ and create a new text document titled "secure-ssh.sh" using  vi. 
+This is what the code should look like. [[https://github.com/vtfox3/tech-journal/blob/master/sys265/linux/centos7/secure-ssh.sh]]  
