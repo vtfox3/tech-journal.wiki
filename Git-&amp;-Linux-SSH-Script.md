@@ -1,0 +1,1 @@
+[[https://github.com/vtfox3/tech-journal/blob/master/sys265/linux/centos7/secure-ssh.sh]]
