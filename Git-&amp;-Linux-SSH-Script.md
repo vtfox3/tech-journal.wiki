@@ -13,4 +13,8 @@ RSA keypair: on web01 machine, create a public key pair using _ssh-keygen -t rsa
 On docker01 machine, pull newest repository version which will contain the keypair.  
   
 Now traverse to /tech-journal/sys265/linux/centos7/ and create a new text document titled "secure-ssh.sh" using  vi. 
-This is what the code should look like. [[https://github.com/vtfox3/tech-journal/blob/master/sys265/linux/centos7/secure-ssh.sh]]  
+This is what the code should look like. [[https://github.com/vtfox3/tech-journal/blob/master/sys265/linux/centos7/secure-ssh.sh]] Make sure you have rwx permissions on this file, check using _ls -l secure-ssh.sh_ If permissions are screwed, use _chmod +rwx secure-ssh.sh_
+  
+Make a new user using the secure-ssh script: _./secure-ssh.sh newuser1
+  
+PuTTy into web01 and ssh into docker01's new user. 
