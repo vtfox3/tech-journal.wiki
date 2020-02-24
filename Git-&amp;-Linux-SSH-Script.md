@@ -17,4 +17,4 @@ This is what the code should look like. [[https://github.com/vtfox3/tech-journal
   
 Make a new user using the secure-ssh script: _./secure-ssh.sh newuser1_ which will show up in the home directory.  
   
-PuTTy into web01 and ssh into docker01's new user. This will not require a password to do. 
+PuTTy into web01 and ssh into docker01's new user. If done correctly, this will not require a password to do. 
