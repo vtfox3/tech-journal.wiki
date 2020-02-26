@@ -9,7 +9,7 @@ Use the _git add ._ command, check the git status using _git status_. If there a
   
 We also used Git on windows, which you can download here https://git-scm.com/downloads . Whenever any major changes are made make sure to commit and push said changes to the repo. When transferring to the windows machine make sure to clone the repo from github.com ^ and _git pull_ when necessary.  
   
-RSA keypair: on web01 machine, create a public key pair using _ssh-keygen -t rsa -C "sys265" then commit and push to repo. 
+RSA keypair: on web01 machine, create a public key pair using _ssh-keygen -t rsa -C "sys265"_ then commit and push to repo. 
 On docker01 machine, pull newest repository version which will contain the keypair.  
   
 Now traverse to /tech-journal/sys265/linux/centos7/ and create a new text document titled "secure-ssh.sh" using  vi. 
