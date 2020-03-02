@@ -42,3 +42,4 @@ If for some reason you get "permission denied" when trying to either ssh-copy-id
 Install ansible-galaxy:  
 _ansible-galaxy install semuadmin.webmin -p roles/_  
 Make a new playbook titled [[webmin.yml]]
+Execute the playbook: _ansible-playbook -i inventory.txt roles/webmin.yml_
