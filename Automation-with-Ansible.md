@@ -33,3 +33,8 @@ deployer ALL=(ALL) NOPASSWD:ALL
 ```
 Now create a new ssh keypair on controller using _ssh-keygen_  
 Copy the key onto ansible02: _ssh-copy-id deployer@ansible02-james_
+from controller, _ssh deployer02@ansible01-james_ and do the same for ansible02  
+  
+  
+**TROUBLESHOOTING**  
+If for some reason you get "permission denied" when trying to either ssh-copy-id or ssh into either of these machines check /home/deployer/.ssh
