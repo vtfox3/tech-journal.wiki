@@ -16,4 +16,4 @@ network:
 Make a sudo user named deployer on all three machines.  
 Centos 7: _useradd deployer_, _passwd deployer_, usermod -a -G wheel deployer_  
 Ubuntu: _adduser deployer_ and add password as prompted, usermod -a -G sudo deployer_  
-*Install ansible:*
+**Install ansible:**
