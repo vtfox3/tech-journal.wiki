@@ -1,4 +1,5 @@
 **Pre-Flight Setup**  
+  
 Make sure all machines are on the proper Network Adapter.  
 Start by setting up root named users on the two ansible machines and the controller machine with proper IP addresses, DNS records on the mgmt machine. Reminder: ansible machines are centos 7 and the controller is ubuntu. Use _nmtui_ on centos7 machines, the IP for ansible01 should be 10.0.5.91 and ansible02 should be 10.0.5.92. To change the networking info on controller use _cd etc/netplan_ and _vi 50-cloud-init.yml_  
 Enter the following text into the yml file.
@@ -16,5 +17,6 @@ network:
 ```
 Make a sudo user named deployer on all three machines.  
 Centos 7: _useradd deployer_, _passwd deployer_, usermod -a -G wheel deployer_  
-Ubuntu: _adduser deployer_ and add password as prompted, usermod -a -G sudo deployer_  
-**Install ansible:**
+Ubuntu: _adduser deployer_ and add password as prompted, usermod -a -G sudo deployer_    
+**Install ansible:**  
+  
