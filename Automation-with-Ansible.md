@@ -12,3 +12,6 @@ network:
             search: [james.local]
             addresses: [10.0.5.5]
 ```
+Make a sudo user named deployer on all three machines.  
+Centos 7: _useradd deployer_, _passwd deployer_, usermod -a -G wheel deployer_  
+Ubuntu: _adduser deployer_ and add password as prompted, usermod -a -G sudo deployer_
