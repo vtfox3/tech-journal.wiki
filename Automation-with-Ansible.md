@@ -38,3 +38,6 @@ from controller, _ssh deployer02@ansible01-james_ and do the same for ansible02
   
 **TROUBLESHOOTING**  
 If for some reason you get "permission denied" when trying to either ssh-copy-id or ssh into either of these machines check /home/deployer/.ssh
+
+Install ansible-galaxy:  
+_ansible-galaxy install semuadmin.webmin -p roles/_  
