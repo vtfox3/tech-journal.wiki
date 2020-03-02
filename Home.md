@@ -5,6 +5,7 @@
 [[2/9/2020 Lab 02 CentOS 8]]  
 [[Docker]]  
 [[Git & Linux SSH Script]]  
+[[Automation with Ansible]]  
 ## Projects
 [[Docker Project]]
   
