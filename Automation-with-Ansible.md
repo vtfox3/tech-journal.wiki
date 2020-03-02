@@ -27,3 +27,7 @@ sudo apt-get install sshpass ansible -y
 sudo apt-get install python-pip python-setuptools -y
 sudo pip install wheel pywinrm pywinrm[kerberos]
 ```
+on both ansible machines, as root, got to /etc and vi into sudoers. At the bottom, enter a new line with the text:
+```
+deployer ALL=(ALL) NOPASSWD:ALL
+```
