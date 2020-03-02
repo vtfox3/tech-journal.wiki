@@ -31,3 +31,5 @@ on both ansible machines, as root, got to /etc and vi into sudoers. At the botto
 ```
 deployer ALL=(ALL) NOPASSWD:ALL
 ```
+Now create a new ssh keypair on controller using _ssh-keygen_  
+Copy the key onto ansible02: _ssh-copy-id deployer@ansible02-james_
