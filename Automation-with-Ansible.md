@@ -114,3 +114,6 @@ Install this playbook on the windows machine from controller: _ansible-playbook 
 Once this is complete, change the STATE in that file from "present" to "absent" and rerun the playbook  
 
 Now we're going to add notepad++ to the playbook directly under -7zip, _- notepadplusplus_ and change state back to present.
+
+Final step is to check if these packages installed on the mgmt machine, so with powershell enter  
+_C:\ProgramData\chocolatey\bin\choco.exe list --local-only_ -- should output firefox, notepad++ and chocolatey
