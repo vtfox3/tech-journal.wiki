@@ -73,5 +73,6 @@ _vi cockpit.yml_
                   - proto: tcp
                     port: 9090
 ```
-Now execute your playbook using _ansible-playbook -i inventory.txt roles/cockpit.yml_
-And access the web client via chrome on the mgmt machine _https://ansible01-james:9090_ and log in as root
+Now execute your playbook using _ansible-playbook -i inventory.txt roles/cockpit.yml_  
+And access the web client via chrome on the mgmt machine _https://ansible01-james:9090_ and log in as root  
+
