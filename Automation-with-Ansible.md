@@ -113,4 +113,4 @@ Insert the following code into this new playbook:
 Install this playbook on the windows machine from controller: _ansible-playbook -i inventory.txt roles/windows_software.yml --ask-pass_  
 Once this is complete, change the STATE in that file from "present" to "absent" and rerun the playbook  
 
-Now we're going to add notepad++ to the playbook directly under -7zip, _- notepadplusplus_
+Now we're going to add notepad++ to the playbook directly under -7zip, _- notepadplusplus_ and change state back to present.
