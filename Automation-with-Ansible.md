@@ -76,3 +76,6 @@ _vi cockpit.yml_
 Now execute your playbook using _ansible-playbook -i inventory.txt roles/cockpit.yml_  
 And access the web client via chrome on the mgmt machine _https://ansible01-james:9090_ and log in as root  
 
+Using Ansible on Windows - Setup:  
+open powershell as admin   
+wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1
