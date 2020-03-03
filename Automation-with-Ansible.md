@@ -49,6 +49,15 @@ Access this on the web client via _https://ansible02-james.james.local:10000_ an
 Using cockpit on ansible:  
 Install cockpit using _ansible-galaxy install oasis_roles.cockpit_ and _ansible-galaxy install oasis_roles.firewalld_  
   
+_vi inventory.txt_ -- add the following code  
+
+```
+[cockpit]
+ansible01-james
+[webmin]
+ansible02-james
+```
+  
 Make a playbook under /ansible/roles/  
 _vi cockpit.yml_
 ```
@@ -64,3 +73,4 @@ _vi cockpit.yml_
                   - proto: tcp
                     port: 9090
 ```
+Now execute your playbook using _ansible-playbook -i inventory.txt roles/cockpit.yml_
