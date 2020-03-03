@@ -78,4 +78,4 @@ And access the web client via chrome on the mgmt machine _https://ansible01-jame
 
 Using Ansible on Windows - Setup:  
 open powershell as admin   
-wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1
+wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scrips/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1
