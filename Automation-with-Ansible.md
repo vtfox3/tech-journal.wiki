@@ -110,4 +110,5 @@ Insert the following code into this new playbook:
               - 7zip
               state: present
 ```
-Install this playbook on the windows machine from controller: _ansible-playbook -i inventory.txt roles/windows_software.yml --ask-pass_
+Install this playbook on the windows machine from controller: _ansible-playbook -i inventory.txt roles/windows_software.yml --ask-pass_  
+Once this is complete, change the STATE in that file from "present" to "absent" and rerun the playbook  
