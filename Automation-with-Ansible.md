@@ -94,3 +94,19 @@ ansible_winrm_server_cert_validation=ignore
 ansible_winrm_transport=ntlm
 ansible_winrm_port=5986
 ```
+
+Software deployment using win_chocolatey
+using vi, create a new playbook using under /roles/ called _windows_software.yml_
+Insert the following code into this new playbook:
+```
+---
+  - name: Install Windows Applications
+    hosts: windows
+    tasks:
+        - name: Install Firefox and 7zip
+          win_chocolatey:
+              name:
+              - firefox
+              - 7zip
+              state: present
+```
