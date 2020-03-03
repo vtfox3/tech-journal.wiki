@@ -110,4 +110,4 @@ Insert the following code into this new playbook:
               - 7zip
               state: present
 ```
-Install this playbook on the windows machine: _ansible-playbook -i inventory.txt roles/windows_software.yml --ask-pass_
+Install this playbook on the windows machine from controller: _ansible-playbook -i inventory.txt roles/windows_software.yml --ask-pass_
