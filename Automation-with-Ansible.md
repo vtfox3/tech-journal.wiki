@@ -42,4 +42,25 @@ If for some reason you get "permission denied" when trying to either ssh-copy-id
 Install ansible-galaxy:  
 _ansible-galaxy install semuadmin.webmin -p roles/_  
 Make a new playbook titled [[webmin.yml]]  
-Execute the playbook: _ansible-playbook -i inventory.txt roles/webmin.yml_
+Execute the playbook: _ansible-playbook -i inventory.txt roles/webmin.yml_  
+Access this on the web client via _https://ansible02-james.james.local:10000_ and log in as root  
+  
+  
+Using cockpit on ansible:  
+Install cockpit using _ansible-galaxy install oasis_roles.cockpit_ and _ansible-galaxy install oasis_roles.firewalld_  
+  
+Make a playbook under /ansible/roles/  
+_vi cockpit.yml_
+```
+- hosts: cockpit
+  become: true
+  roles:
+          - oasis_roles.cockpit
+          - oasis_roles.firewalld
+
+  vars:
+          firewalld_zone: public
+          firewalld_ports_open:
+                  - proto: tcp
+                    port: 9090
+```
