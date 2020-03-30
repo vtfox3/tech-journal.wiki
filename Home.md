@@ -6,6 +6,7 @@
 [[Docker]]  
 [[Git & Linux SSH Script]]  
 [[Automation with Ansible]]  
+[[AD GPO + Software Deploy]]
 ## Projects
 [[Docker Project]]
   
