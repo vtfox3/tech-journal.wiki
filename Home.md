@@ -8,7 +8,8 @@
 [[Automation with Ansible]]  
 [[AD GPO + Software Deploy]]
 ## Projects
-[[Docker Project]]
+[[Docker Project]]  
+[[Final Project]]
   
 # SYS-255
 ## Welcome to the tech-journal wiki!  
