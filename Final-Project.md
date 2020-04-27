@@ -9,4 +9,4 @@
 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | Show AD security group containing members, then prove one of those users can sudo to root on util | This linux-admin user should be able to sudo to root on the util machine, proving they in fact have admin privileges |||
 | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) |||||
 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. |||||
-| Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | Show the group policy is in effect on MGMT1, on WK1 and WK2 show that the corporate wallpaper is applied |||||
+| Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | Show the group policy is in effect on MGMT1, on W1 and W2 show that the corporate wallpaper is applied |||||
